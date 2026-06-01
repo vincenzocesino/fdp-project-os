@@ -1,0 +1,51 @@
+# === DATI OPERATIVI SENSIBILI — MAI PUBBLICARE ===
+
+# P001 Printmast: dati aziendali reali, credenziali, script interni
+P001_PRINTMAST/
+
+# Cartella stampa (CV bozze, doc interni)
+_STAMPA/
+
+# CV e dati personali fondatore
+_FDP_MASTER/06_FONDATORE/
+
+# Sprint log e documenti interni con contesto personale
+_FDP_MASTER/07_SVILUPPO_FDP/
+
+# CLAUDE.md: contiene contesto personale e strategico interno
+CLAUDE.md
+**/CLAUDE.md
+
+# === CREDENZIALI E SEGRETI ===
+credentials.json
+token.json
+.env
+.env.local
+**/.env
+**/.env.local
+*.secret
+
+# === FILE BINARI E DATI ===
+**/*.xlsx
+**/*.xls
+**/*.csv
+**/*.pdf
+**/*.docx
+**/*.doc
+
+# === PYTHON ===
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# === NODE ===
+node_modules/
+.next/
+*.tsbuildinfo
+dist/
+build/
+
+# === OS ===
+.DS_Store
+Thumbs.db
